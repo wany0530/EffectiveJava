@@ -39,6 +39,14 @@ public class Singer
     }
 }
 
+/**
+ * 두번째 방법 : private 생성자 + 정적 팩터리 메서드
+ *
+ * TODO 장점 1 : API를 바꾸지 않고 싱글턴이 아니게 변경할 수 있다. (getInstance() 안에서 직접 해보기)
+ * TODO 장점 2 : 제네릭 싱글턴 팩터리로 만들 수 있다.
+ * TODO 장점 3 : 정적 팩터리의 메서드 참조를 Supplier로 사용할 수 있다.
+ * TODO 단점 : 첫번째 방법과 비교해서 정리하기
+ */
 class OtherSinger
 {
     private static final OtherSinger instance = new OtherSinger();
